@@ -1,0 +1,1 @@
+Mumcord Mobile is licensed under the [AGPL-3.0](https://github.com/Mumcord/mumcord-mobile/blob/main/LICENSE) · [Source code](https://github.com/Mumcord/mumcord-mobile) · [Website](https://mumcord.app/en/mobile) · [Desktop app](https://github.com/Mumcord/mumcord)
